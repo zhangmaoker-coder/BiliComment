@@ -179,7 +179,7 @@ ${messages.map(m => ` ${m.author}: ${m.comment}`).join('\n')}
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer 1ace1c56-8da9-4f78-a50d-8f361f72051b' // 👈 替换为你的 API Key
+        'Authorization': 'Bearer ' // 👈 替换为你的 API Key
       },
       body: JSON.stringify({
         model: "doubao-seed-1-6-flash-250828",
@@ -236,7 +236,7 @@ ${messages.join('\n')}
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer 1ace1c56-8da9-4f78-a50d-8f361f72051b' // 👈 替换为你的 API Key
+        'Authorization': 'Bearer ' // 👈 替换为你的 API Key
       },
       body: JSON.stringify({
         model: "doubao-seed-1-6-flash-250828",
