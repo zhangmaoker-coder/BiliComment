@@ -1,0 +1,26 @@
+{
+  // 普通终端默认使用 CMD
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  
+  // ⚠️ 关键：右键"在终端中打开"使用 CMD
+  "terminal.integrated.automationProfile.windows": {
+    "path": "C:\\Windows\\System32\\cmd.exe",
+    "icon": "terminal-cmd"
+  },
+  
+  // 可选：显式定义 profiles（确保 CMD 可用）
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    }
+  }
+}

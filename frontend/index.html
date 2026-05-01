@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+    <style>
+  /* 全局重置 */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* 防止水平滚动 */
+  html, body {
+    overflow-x: hidden !important;
+    width: 100vw;
+    max-width: 100vw;
+  }
+  
+  /* 确保根容器不溢出 */
+  #root {
+    overflow-x: hidden !important;
+    width: 100vw;
+    max-width: 100vw;
+  }
+</style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+      <div id="modal-root"></div>
+  </body>
+</html>
+<style>
+  body, #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    /* overflow-x: auto; 允许横向滚动（如果内容超宽） */
+  }
+</style>
